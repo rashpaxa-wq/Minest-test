@@ -2,9 +2,9 @@
 
 import argparse
 from typing import Set
-from .analyzer import analyze_image
-from .model import MinesProbabilityEngine
-from .vision import extract_grid_cells, load_and_crop_grid, render_overlay
+from analyzer import analyze_image
+from model import MinesProbabilityEngine
+from vision import extract_grid_cells, load_and_crop_grid, render_overlay
 
 
 def _parse_indices(raw: str, max_index: int) -> Set[int]:
