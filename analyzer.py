@@ -1,8 +1,8 @@
 """High-level workflow coordinating vision extraction, tile state assignment, and scoring."""
 
 from typing import Dict, Optional, Set, Tuple
-from .model import MinesProbabilityEngine
-from .vision import extract_grid_cells, load_and_crop_grid, render_overlay
+from model import MinesProbabilityEngine
+from vision import extract_grid_cells, load_and_crop_grid, render_overlay
 
 
 def analyze_image(
