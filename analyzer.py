@@ -44,3 +44,27 @@ def analyze_image(
         "unopened_count": unopened_count,
         "output_image": saved_path,
     }
+
+
+def analyze_image_object(
+    image_path: str,
+    rows: int = 3,
+    cols: int = 3,
+    total_mines: int = 3,
+    crop_box: Optional[Tuple[int, int, int, int]] = None,
+    safe_indices: Optional[Set[int]] = None,
+    mine_indices: Optional[Set[int]] = None,
+    use_color_suggestions: bool = False,
+    out_path: str = "annotated_mines.png",
+) -> Dict:
+    return analyze_image(
+        image_path=image_path,
+        rows=rows,
+        cols=cols,
+        total_mines=total_mines,
+        crop_box=crop_box,
+        safe_indices=set(safe_indices or ()),
+        mine_indices=set(mine_indices or ()),
+        use_color_suggestions=use_color_suggestions,
+        out_path=out_path,
+    )
